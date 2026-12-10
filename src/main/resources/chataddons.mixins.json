@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "com.safhy.chataddons.mixin",
+  "compatibilityLevel": "JAVA_${java}",
+  "client": [
+    "ChatHeightMixin",
+    "ChatHudAccessor",
+    "ChatHudMixin",
+    "ChatScreenMixin",
+    "ClientPacketListenerMixin",
+    "CommandSuggestionsAccessor",
+    "CommandSuggestionsMixin",
+    "EditBoxAccessor",
+    "GuiMessageLineMixin",
+    "InGameHudMixin",
+    "MinecraftMixin",
+    "SuggestionsListAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

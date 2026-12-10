@@ -1,4 +1,6 @@
-# ChatLookup
+# ChatAddons
+
+*(formerly ChatLookup)*
 
 Your all-in-one chat utility mod!
 
@@ -24,7 +26,12 @@ Your all-in-one chat utility mod!
 
 **Math preview** - type an equation like `2+2` into the chat box and the answer pops up above it. Works mid-sentence too, and pressing `Tab` swaps the equation for the result. Supports `+`, `-`, `*`, `/` and brackets.
 
-**And many more!** - message stacking, timestamps, mention detector, smooth chat animations...
+**Command aliases** - create your own client-side commands that run another command. `/a` can stand for `/minecraft:give @p diamond_leggings 1`, or take arguments: with `/minecraft:give @p {arg1} {arg2}` typing `/a diamond_helmet 4` fills them in. The last argument takes all remaining words, and `{player}` is replaced with your own nick. Every argument can have its own tab completion: online players, your own list of values, or nothing. Aliases work right away, no restart needed. Set them up under the Aliases tab in the settings.
+
+**Animations** - the chat window and the input bar slide in when you open the chat, new messages slide and fade in, and scrolling with the mouse wheel (or Page Up / Page Down) glides instead of jumping. Every animation can be turned on or off separately under the Animations tab in the settings.
+
+
+**And many more!** - message stacking, timestamps, mention detector, player heads...
 
 ## Configuration
 

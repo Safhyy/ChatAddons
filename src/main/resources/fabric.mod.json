@@ -1,30 +1,33 @@
 {
   "schemaVersion": 1,
-  "id": "chatlookup",
+  "id": "chataddons",
   "version": "${version}",
-  "name": "ChatLookup",
+  "name": "ChatAddons",
   "description": "Your all-in-one chat utility mod!",
   "authors": [
     "Safhy"
   ],
   "license": "GPL-3.0",
   "contact": {
-		"sources": "https://github.com/Safhyy/ChatLookup",
-		"homepage": "https://modrinth.com/mod/chatlookup",
-		"issues": "https://github.com/Safhyy/ChatLookup/issues"
+		"sources": "https://github.com/Safhyy/ChatAddons",
+		"homepage": "https://modrinth.com/project/dDytG14R",
+		"issues": "https://github.com/Safhyy/ChatAddons/issues"
 	},
-  "icon": "assets/chatlookup/icon.png",
+  "icon": "assets/chataddons/icon.png",
+  "provides": [
+    "chatlookup"
+  ],
   "environment": "client",
   "entrypoints": {
     "client": [
-      "com.safhy.chatlookup.ChatLookup"
+      "com.safhy.chataddons.ChatAddons"
     ],
     "modmenu": [
-      "com.safhy.chatlookup.ModMenuIntegration"
+      "com.safhy.chataddons.ModMenuIntegration"
     ]
   },
   "mixins": [
-    "chatlookup.mixins.json"
+    "chataddons.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.16.0",

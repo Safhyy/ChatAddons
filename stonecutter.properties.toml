@@ -1,10 +1,10 @@
-mod.id = "chatlookup"
-mod.version = "1.2.0"
+mod.id = "chataddons"
+mod.version = "2.0.0"
 # Minimum Java version (26.1+ requires Java 25)
 mod.java = "21"
 
 deps.fabric_loader = "0.19.3"
-loomx.loom_version = "1.17-SNAPSHOT"
+loomx.loom_version = "1.20.1"
 
 ["1.21.1"]
 deps.modmenu = "11.0.4"
@@ -42,4 +42,10 @@ mod.java = "25"
 deps.modmenu = "21.0.0"
 mod.mc_compat = "26.3"
 mod.mc_releases = ["26.3"]
+mod.java = "25"
+
+["26.4"]
+deps.modmenu = "22.0.0-rc.1"
+mod.mc_compat = "26.4"
+mod.mc_releases = ["26.4"]
 mod.java = "25"

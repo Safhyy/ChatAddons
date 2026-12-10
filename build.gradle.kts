@@ -58,7 +58,7 @@ tasks.processResources {
         "java" to javaVersion.toString()
     )
     props.forEach { (key, value) -> inputs.property(key, value) }
-    filesMatching(listOf("fabric.mod.json", "chatlookup.mixins.json")) { expand(props) }
+    filesMatching(listOf("fabric.mod.json", "chataddons.mixins.json")) { expand(props) }
 }
 
 tasks.jar {
